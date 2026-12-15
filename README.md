@@ -15,14 +15,16 @@
   <img src="https://img.shields.io/badge/License-MIT-2EA44F?style=for-the-badge" alt="MIT license">
 </p>
 
+> **Fork of [Napzeee/fortnite-pirate-token-claim-all-extension](https://github.com/Napzeee/fortnite-pirate-token-claim-all-extension)** with fixes: full jam tracks catalog, no more getting stuck on "Reading the shop…", spanish site support and rechecking skipped items. All credit for the extension goes to Napzeee. These changes are proposed upstream in [PR #6](https://github.com/Napzeee/fortnite-pirate-token-claim-all-extension/pull/6), if it gets merged use the original.
+
 <p align="center">
-  <a href="https://github.com/Napzeee/fortnite-pirate-token-claim-all-extension/releases/latest/download/pirate-token-claim-all-extension.zip"><b>Download the extension</b></a> ·
+  <a href="https://github.com/UlfusonXenon/fortnite-pirate-token-claim-all-extension/releases/latest/download/pirate-token-claim-all-extension.zip"><b>Download the extension</b></a> ·
   <a href="#install-the-extension">Install</a> ·
   <a href="#usage">Usage</a> ·
   <a href="#faq">FAQ</a>
 </p>
 
-The Pirate Shop Access token (also called the Pirate Token or Item Shop Token) makes everything sold for V-Bucks in the Fortnite Item Shop free for 14 days, but every item still has to be claimed one by one. This browser extension claims all of them for you in one click. A full shop usually takes 20 to 30 seconds.
+The Pirate Shop Access token (also called the Pirate Token or Item Shop Token) makes everything sold for V-Bucks in the Fortnite Item Shop free for 14 days, but every item still has to be claimed one by one. This browser extension claims all of them for you in one click. The first run can take 15 to 20 minutes since it also claims the full jam tracks catalog, after that a full shop takes a couple of minutes.
 
 https://github.com/user-attachments/assets/5c0667a6-c0e3-4b4a-bf65-8775d96fb979
 
@@ -35,7 +37,7 @@ https://github.com/user-attachments/assets/5c0667a6-c0e3-4b4a-bf65-8775d96fb979
 - Light and dark mode.
 
 ## Install the extension
-1. Download the extension: **[pirate-token-claim-all-extension.zip](https://github.com/Napzeee/fortnite-pirate-token-claim-all-extension/releases/latest/download/pirate-token-claim-all-extension.zip)**, then unzip it (right-click > Extract All).
+1. Download the extension: **[pirate-token-claim-all-extension.zip](https://github.com/UlfusonXenon/fortnite-pirate-token-claim-all-extension/releases/latest/download/pirate-token-claim-all-extension.zip)**, then unzip it (right-click > Extract All).
 2. Open `chrome://extensions` (or `edge://extensions`) and turn on **Developer mode** in the top right corner.
 3. Click **Load unpacked** and select the unzipped folder.
 
